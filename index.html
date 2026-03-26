@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💖</title>
+
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      color: #cc3366;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 30px;
+    }
+
+    .box {
+      background: #fff0f5;
+      padding: 20px;
+      margin: auto;
+      width: 80%;
+      max-width: 600px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(255, 105, 135, 0.2);
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 15px;
+      border: none;
+      background: #ffe6f0;
+    }
+
+    button {
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      background: #ff80aa;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff4d88;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>💖 Just for You 💖</h1>
+<p>Answer honestly from your heart 🫶🏻</p>
+
+<div class="box">
+<form id="quizForm">
+
+<p>1. What is the attractive thing you find about me?</p>
+<input type="text" required>
+
+<p>2. If I was a Disney character who would I be?</p>
+<input type="text" required>
+
+<p>3. Am I precious?</p>
+<input type="text" required>
+
+<p>4. How will you find out I'm sad?</p>
+<input type="text" required>
+
+<p>5. What are the words I always repeat?</p>
+<input type="text" required>
+
+<p>6. What will you do for me to show your love?</p>
+<input type="text" required>
+
+<p>7. Will you get rid of anything if I'm not comfortable?</p>
+<input type="text" required>
+
+<p>8. What will you do if I try to leave — chase or let go?</p>
+<input type="text" required>
+
+<p>9. How much do you regret being with me?</p>
+<input type="text" required>
+
+<p>10. If I disappear and only you remember me, what will you do first?</p>
+<input type="text" required>
+
+<button type="button" onclick="finishQuiz()">Finish 💖</button>
+
+</form>
+</div>
+
+<div id="final" style="display:none;">
+  <h2>💌 Thank you for answering 💌</h2>
+  <p>You mean everything to me 🫶🏻💖</p>
+</div>
+
+<script>
+function finishQuiz() {
+  let inputs = document.querySelectorAll("input");
+  for(let i = 0; i < inputs.length; i++){
+    if(inputs[i].value === ""){
+      alert("Please answer all questions 💕");
+      return;
+    }
+  }
+
+  document.querySelector(".box").style.display = "none";
+  document.getElementById("final").style.display = "block";
+}
+</script>
+
+</body>
+</html>
